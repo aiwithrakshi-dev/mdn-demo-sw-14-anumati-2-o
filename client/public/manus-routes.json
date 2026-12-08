@@ -1,0 +1,160 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Landing"
+    },
+    {
+      "path": "/login",
+      "title": "Sign in"
+    },
+    {
+      "path": "/signup",
+      "title": "Sign up"
+    },
+    {
+      "path": "/forgot",
+      "title": "Forgot password"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Forgot password"
+    },
+    {
+      "path": "/reset/:token",
+      "title": "Reset password"
+    },
+    {
+      "path": "/reset-password/:token",
+      "title": "Reset password"
+    },
+    {
+      "path": "/invite/:token",
+      "title": "Accept invite"
+    },
+    {
+      "path": "/r/:token",
+      "title": "Shared report"
+    },
+    {
+      "path": "/rule-packs",
+      "title": "Rule packs"
+    },
+    {
+      "path": "/rule-packs/:packId",
+      "title": "Rule pack detail"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms"
+    },
+    {
+      "path": "/app/onboarding",
+      "title": "Onboarding"
+    },
+    {
+      "path": "/app",
+      "title": "Dashboard"
+    },
+    {
+      "path": "/app/projects",
+      "title": "Projects"
+    },
+    {
+      "path": "/app/projects/new",
+      "title": "New project"
+    },
+    {
+      "path": "/app/projects/:projectId",
+      "title": "Project"
+    },
+    {
+      "path": "/app/projects/:projectId/drawings",
+      "title": "App Projects :Projectid Drawings"
+    },
+    {
+      "path": "/app/projects/:projectId/plan-data",
+      "title": "App Projects :Projectid Plan-Data"
+    },
+    {
+      "path": "/app/projects/:projectId/checks",
+      "title": "App Projects :Projectid Checks"
+    },
+    {
+      "path": "/app/projects/:projectId/envelope",
+      "title": "App Projects :Projectid Envelope"
+    },
+    {
+      "path": "/app/projects/:projectId/documents",
+      "title": "App Projects :Projectid Documents"
+    },
+    {
+      "path": "/app/projects/:projectId/revisions",
+      "title": "App Projects :Projectid Revisions"
+    },
+    {
+      "path": "/app/projects/:projectId/submission",
+      "title": "App Projects :Projectid Submission"
+    },
+    {
+      "path": "/app/projects/:projectId/deviation",
+      "title": "App Projects :Projectid Deviation"
+    },
+    {
+      "path": "/app/projects/:projectId/activity",
+      "title": "App Projects :Projectid Activity"
+    },
+    {
+      "path": "/app/projects/:projectId/drawings/:drawingId",
+      "title": "App Projects :Projectid Drawings :Drawingid"
+    },
+    {
+      "path": "/app/checks/:checkId",
+      "title": "Check detail"
+    },
+    {
+      "path": "/app/reports",
+      "title": "Reports"
+    },
+    {
+      "path": "/app/reports/:reportId",
+      "title": "Report detail"
+    },
+    {
+      "path": "/app/rule-packs",
+      "title": "App Rule-Packs"
+    },
+    {
+      "path": "/app/rule-packs/:packId",
+      "title": "App Rule-Packs :Packid"
+    },
+    {
+      "path": "/app/activity",
+      "title": "Activity"
+    },
+    {
+      "path": "/app/design-system",
+      "title": "Design system"
+    },
+    {
+      "path": "/app/settings",
+      "title": "Settings"
+    },
+    {
+      "path": "/app/settings/:section",
+      "title": "App Settings :Section"
+    },
+    {
+      "path": "/admin",
+      "title": "Admin"
+    },
+    {
+      "path": "/admin/:section",
+      "title": "Admin section"
+    }
+  ]
+}
